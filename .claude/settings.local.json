@@ -1,0 +1,32 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(brew install:*)",
+      "Bash(pdftoppm:*)",
+      "Bash(pdftotext:*)",
+      "Bash(flutter --version:*)",
+      "Bash(firebase:*)",
+      "Bash(flutter create:*)",
+      "Bash(flutter pub add:*)",
+      "Bash(flutter build:*)",
+      "Bash(flutter run:*)",
+      "Bash(open https://stacklabs-company.web.app)",
+      "Bash(git add:*)",
+      "Bash(git commit:*)",
+      "Bash(git push:*)",
+      "Bash(gh repo create:*)",
+      "Bash(brew list:*)",
+      "Bash(gh auth:*)",
+      "Bash(git remote:*)",
+      "Bash(open https://github.com/tainguyen07/stacklabs-company)",
+      "WebFetch(domain:stacklabs-company.web.app)",
+      "Bash(git -C /Users/macos/Desktop/my-project rev-parse --show-toplevel)",
+      "Bash(git -C /Users/macos/Desktop rev-parse --show-toplevel)",
+      "Bash(git -C /Users/macos/Desktop/my-project/profile-company rev-parse:*)",
+      "Bash(git init:*)"
+    ]
+  },
+  "enabledMcpjsonServers": [
+    "claude-flow"
+  ]
+}
